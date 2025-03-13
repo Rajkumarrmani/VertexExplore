@@ -1,0 +1,69 @@
+# Built application files
+*.apk
+*.ap_
+
+# Gradle files
+.gradle/
+build/
+**/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log files
+*.log
+
+# Android Studio specific files
+.idea/
+*.iml
+*.hprof
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (API keys)
+google-services.json
+app/google-services.json
+
+# NDK
+obj/
+
+# IntelliJ
+out/
+
+# Proguard
+proguard/*.txt
+
+# Miscellaneous
+.DS_Store
+*.class
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+
+# Crashlytics
+crashlytics-build.properties
+
+# Firebase
+firebase-debug.log
+
+# Jetpack Compose
+.compose/
+
+# Kotlin build folders
+kotlin/
+
+# VSCode
+.vscode/
+
+# Mac system files
+*.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Other local files
+*.local
